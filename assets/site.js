@@ -6,6 +6,14 @@
     btn.setAttribute('aria-expanded', open);
     btn.textContent = open ? 'Close' : 'Menu';
   });
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var el = document.getElementById(b.dataset.copy);
+      function pick() { getSelection().selectAllChildren(el); b.textContent = 'Selected'; }
+      if (navigator.clipboard) navigator.clipboard.writeText(el.textContent).then(function () { b.textContent = 'Copied'; }, pick);
+      else pick();
+    });
+  });
   // The forms prepare a message in the visitor's own WhatsApp or email app.
   document.querySelectorAll('form[data-subject]').forEach(function (f) {
     f.addEventListener('submit', function (e) {
