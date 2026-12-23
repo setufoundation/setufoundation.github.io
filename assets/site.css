@@ -156,7 +156,7 @@ fieldset{border:0;margin:0;padding:0}.chips{display:flex;flex-wrap:wrap;gap:.5re
 .hint{color:var(--deck);font-size:1rem}
 .foot{background:var(--deep);color:#dbe8e0;padding:4rem 0 2rem;border-radius:var(--r) var(--r) 0 0}.foot a{color:#fff}.foot .cols{display:grid;gap:2.2rem}@media (min-width:48rem){.foot .cols{grid-template-columns:1.5fr 1fr 1.3fr;gap:3rem}}.foot ul{list-style:none;padding:0;margin:0;display:grid;gap:.15rem}.foot li a{display:inline-block;padding:.35rem 0;text-decoration:none}.foot li a:hover{text-decoration:underline}.foot h2{font-size:1.4rem;color:#fff;margin-bottom:.7rem;letter-spacing:0}.foot .legal{border-top:1px solid #ffffff33;margin-top:2.2rem;padding-top:1.3rem;font-size:1rem;max-width:none}
 .fbrand{display:flex;align-items:center;gap:.9rem}.fbrand img{width:4.2rem;border-radius:1rem}.fbrand h2{margin:0}.fbrand h2 span{display:block;font:400 1rem/1.3 "Hind Siliguri",sans-serif;color:#dbe8e0}
-.jump{scroll-margin-top:6.5rem}.event .jump{scroll-margin-top:10.5rem}
+.jump{scroll-margin-top:6.5rem}
 /* chat helper */
 .ask{position:fixed;z-index:40;right:1.25rem;bottom:1.25rem;background:var(--deep);color:#fff;border:3px solid #fff;border-radius:99px;font-weight:600;font-size:1.05rem;padding:.55rem 1.4rem .55rem .6rem;display:none;align-items:center;gap:.6rem;box-shadow:0 10px 34px #0006;transition:transform .3s var(--ease)}.ask:hover{transform:translateY(-4px)}.ask img,.chat header img{width:2.6rem;height:2.6rem;border-radius:50%}
 @media (min-width:48rem){.js .ask{display:flex}}
