@@ -80,7 +80,7 @@
   /* Things arrive as you reach them */
   if ('IntersectionObserver' in window && !calm) {
     var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
-    $$('.sec .wrap>*:not(.story):not(.panels),.event .wrap>*,.impact .stack,.impact li,.gal>*,.saps>li,.roster>li,.rows>div,.facts>div,.join .wrap>*').forEach(function (e) {
+    $$('.sec .wrap>*:not(.story):not(.panels),.event .wrap>*,.impact .stack,.impact li,.gal>*,.saps>li,.roster>li,.rows>div,.facts>div,.join .wrap>*,.ptxt>*').forEach(function (e) {
       if (e.querySelector('.gal>*,.saps>li') || e.matches('.gal,.saps,.split.part,.rows,.facts,.roster')) return;
       var i = Array.prototype.indexOf.call(e.parentNode.children, e);
       if (e.matches('li,.gal>*')) e.style.setProperty('--dl', (i % 3) * .1 + 's');
@@ -95,7 +95,7 @@
   var pl = $$('.parts a');
   if (pl.length && 'IntersectionObserver' in window) {
     var so = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) pl.forEach(function (a) { a.classList.toggle('on', a.hash === '#' + e.target.id); }); }); }, { rootMargin: '-45% 0px -50% 0px' });
-    $$('.event').forEach(function (e) { so.observe(e); });
+    $$('.event,.pro').forEach(function (e) { so.observe(e); });
   }
 
   /* Game: 13 taps stand for our 1,300 trees */
@@ -172,6 +172,7 @@
     { k: 'register registered registration legal real fake government trust নিবন্ধন নিবন্ধিত রেজিস্ট্রেশন আসল সরকারি', en: 'Yes. SETU Foundation is a registered non-profit society. Registration no. S-15386/2026, RJSC Dhaka.', bn: 'হ্যাঁ, সেতু ফাউন্ডেশন একটি নিবন্ধিত অলাভজনক সংগঠন। নিবন্ধন নং S-15386/2026, আরজেএসসি, ঢাকা।', u: 'about.html#legal', l: ['See the registration', 'নিবন্ধনের তথ্য দেখুন'] },
     { k: 'contact phone email address office location number hours যোগাযোগ ফোন ঠিকানা অফিস কোথায় নম্বর thikana', en: 'Office: G-26, RH Home Centre, Farmgate, Tejgaon, Dhaka. Phone and WhatsApp: +880 1739-778059. Open Sunday to Thursday, 9:30 am to 6:00 pm.', bn: 'অফিস: জি-২৬, আরএইচ হোম সেন্টার, ফার্মগেট, তেজগাঁও, ঢাকা। ফোন ও হোয়াটসঅ্যাপ: ০১৭৩৯-৭৭৮০৫৯। রবি থেকে বৃহস্পতি, সকাল ৯:৩০ থেকে সন্ধ্যা ৬টা।', u: 'contact.html', l: ['Contact us', 'যোগাযোগ করুন'] },
     { k: 'committee president secretary treasurer leader leaders runs কমিটি সভাপতি সম্পাদক', en: 'SETU is run by a seven-member Executive Committee. Md. Rezaul Karim is President and Md. Jubayer Islam Fahad is General Secretary.', bn: 'সাত সদস্যের কার্যনির্বাহী কমিটি সেতু পরিচালনা করে। সভাপতি মোঃ রেজাউল করিম এবং সাধারণ সম্পাদক মোঃ জুবায়ের ইসলাম ফাহাদ।', u: 'governance.html', l: ['Meet the team', 'কমিটি দেখুন'] },
+    { k: 'ecosetu techsetu reliefsetu programme programmes program programs project projects কর্মসূচি প্রকল্প ইকোসেতু টেকসেতু রিলিফসেতু', en: 'SETU has three programmes. EcoSETU works on trees and climate, TechSETU on digital skills, and ReliefSETU on health information and emergencies.', bn: 'সেতুর তিনটি কর্মসূচি আছে। EcoSETU গাছ ও জলবায়ু নিয়ে, TechSETU ডিজিটাল দক্ষতা নিয়ে এবং ReliefSETU স্বাস্থ্য তথ্য ও জরুরি সহায়তা নিয়ে কাজ করে।', u: 'programs.html', l: ['See the programmes', 'কর্মসূচিগুলো দেখুন'] },
     { k: 'setu mission about purpose goal meaning সেতু লক্ষ্য উদ্দেশ্য মানে', en: 'SETU means bridge. We connect volunteers with communities through three programmes: environment, digital skills, and health and relief.', bn: 'সেতু মানে সংযোগ। পরিবেশ, ডিজিটাল দক্ষতা এবং স্বাস্থ্য ও ত্রাণ—এই তিন কর্মসূচির মাধ্যমে আমরা স্বেচ্ছাসেবকদের মানুষের সঙ্গে যুক্ত করি।', u: 'about.html', l: ['About SETU', 'সেতু সম্পর্কে'] }
   ];
   function find(q) {

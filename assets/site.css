@@ -58,15 +58,15 @@ button{font-family:inherit;cursor:pointer}
 .caps{position:absolute;z-index:5;left:var(--pad);bottom:7.5rem;display:grid;max-width:min(38rem,calc(100% - 2*var(--pad)));pointer-events:none}
 .cap{grid-area:1/1;align-self:end;visibility:hidden;overflow:hidden}.cap.on{visibility:visible;pointer-events:auto}
 .cap>*{opacity:0;translate:0 70%;transition:none}.cap.on>*{opacity:1;translate:0 0;transition:translate .9s var(--ease),opacity .6s}
-.cap.on>:nth-child(2){transition-delay:.12s}.cap.on>:nth-child(3){transition-delay:.22s}
+.cap.on>:nth-child(2){transition-delay:.12s}.cap.on>:nth-child(3){transition-delay:.22s}.cap.on>:nth-child(4){transition-delay:.3s}
 .word{font:800 clamp(4.2rem,17vw,11rem)/.86 "Anek Bangla",sans-serif;letter-spacing:-.04em;word-spacing:.09em;margin-left:-.04em}
-.cap .lead{margin:1.2rem 0 1.5rem;max-width:30ch}
+.cap .lead{margin:.5rem 0 1.5rem;max-width:30ch}
 .ctl{position:absolute;z-index:6;left:var(--pad);bottom:3.2rem;display:flex;align-items:center;gap:.6rem}
 .ctl button{width:48px;height:48px;border-radius:50%;border:1.5px solid #ffffff80;background:#06251a80;color:#fff;display:grid;place-items:center;transition:background .2s,color .2s}.ctl button:hover{background:#fff;color:var(--deep)}
 .ctl svg{width:1.2rem;height:1.2rem;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
 .prog{width:clamp(4rem,14vw,12rem);height:4px;border-radius:4px;background:#ffffff4d;overflow:hidden;margin-left:.6rem}.prog i{display:block;height:100%;background:var(--mango);transform-origin:0 0;transform:scaleX(0)}
 .prog i.run{animation:fill 6.5s linear forwards}.paused .prog i.run{animation-play-state:paused}@keyframes fill{to{transform:scaleX(1)}}
-@media (max-width:63.99rem){.hs{--cw:calc((100% - 2*var(--pad) - .75rem)/2);--ch:6.6rem;--cb:6.6rem}.slide.a{left:var(--pad)}.slide.a,.slide.b{border-radius:1.2rem}.pick{padding:.8rem;font-size:1.25rem}.caps{bottom:18rem}.ctl{bottom:14.2rem}.slide.full{background:#06251a}.slide img{transition:height .95s}.slide.full img{height:68%}.slide::after{background:linear-gradient(0deg,#06251a 33%,#06251ab3 46%,#06251a00 68%)}.cap .lead{margin:.8rem 0 1.1rem}}
+@media (max-width:63.99rem){.hs{--cw:calc((100% - 2*var(--pad) - .75rem)/2);--ch:6.6rem;--cb:6.6rem}.slide.a{left:var(--pad)}.slide.a,.slide.b{border-radius:1.2rem}.pick{padding:.8rem;font-size:1.25rem}.caps{bottom:18rem}.ctl{bottom:14.2rem}.slide.full{background:#06251a}.slide img{transition:height .95s}.slide.full img{height:68%}.slide::after{background:linear-gradient(0deg,#06251a 33%,#06251ab3 46%,#06251a00 68%)}.cap .lead{margin:.3rem 0 1rem}}
 @media (min-width:48rem) and (max-width:63.99rem){.hs{--cb:6rem;--ch:9rem}.caps{bottom:20rem}.ctl{bottom:16rem}}
 /* the bridge draws itself as you scroll */
 .bridge{background:var(--mist);height:260vh}
@@ -168,7 +168,15 @@ fieldset{border:0;margin:0;padding:0}.chips{display:flex;flex-wrap:wrap;gap:.5re
 .dots i{display:inline-block;width:.5rem;height:.5rem;margin-right:.25rem;border-radius:50%;background:var(--leaf-text);animation:hop .8s infinite alternate}.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}@keyframes hop{to{translate:0 -.35rem}}
 .quick{display:flex;gap:.45rem;overflow-x:auto;padding:.2rem 1rem .7rem;scrollbar-width:none}.quick button{flex:none;border:1.5px solid var(--leaf-text);background:#fff;color:var(--leaf-text);border-radius:99px;padding:.5rem 1rem;font-weight:600;font-size:1rem;min-height:44px}
 .chat form{display:flex;gap:.5rem;padding:.7rem;border-top:1px solid var(--line)}.chat form input{border-radius:99px;min-height:48px}.chat form button{flex:none;padding:.6rem 1.2rem}
+/* programme names */
+.prg{font:700 clamp(1.3rem,1.1rem + .8vw,1.8rem)/1.2 "Anek Bangla",sans-serif}.cap .prg{color:var(--mango);margin-top:1rem}.prg.dk{color:var(--leaf-text);margin-bottom:.3rem}
+.pro{background:var(--c);color:var(--t);margin:clamp(1rem,3vw,2rem) clamp(.75rem,2vw,1.5rem) 0;border-radius:var(--r);overflow:hidden;display:grid}
+.pro h2,.pro h3{color:inherit}.pro h2{font-size:clamp(2.8rem,1.6rem + 5vw,5.6rem);line-height:.95}.pro h3{margin-top:1.4rem}.pro a{color:inherit;font-weight:600}
+.ptxt{padding:clamp(1.6rem,5vw,4.5rem)}.ptxt .lead{margin-top:.8rem}.ptxt h3+p{margin-top:.3rem}
+.pimg{order:-1;overflow:hidden}.pimg img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}
+@media (min-width:56rem){.pro{grid-template-columns:1fr 1.1fr;min-height:36rem}.pro:nth-of-type(odd) .pimg{order:0}.pimg{position:relative}.pimg img{position:absolute;inset:0;aspect-ratio:auto}}
 /* arrive on scroll */
 .js .rv{opacity:0;translate:0 3.5rem;transition:opacity .8s,translate 1s var(--ease);transition-delay:var(--dl,0s)}.js .rv.in{opacity:1;translate:0 0}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;translate:0 0}.bridge{height:auto}.pin{position:static;height:auto}.prog{display:none}.story{transform:none!important}}
 @media print{.js .rv{opacity:1;translate:0 0}.tabs,.ask{display:none!important}}
+@media (max-width:22.5rem){.parts a{padding-inline:.6rem;font-size:1rem}}
