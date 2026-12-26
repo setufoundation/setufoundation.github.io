@@ -1,0 +1,44 @@
+/* Volunteer sign-up page */
+.vhead{margin-top:-5rem;background:var(--deep);color:#fff;padding:7.2rem 0 5.5rem;border-radius:0 0 var(--r) var(--r)}
+.vhead .wrap{display:grid;gap:1rem 4rem;align-items:center}
+.vhead h1{color:#fff;font-size:clamp(2.5rem,1.6rem + 4vw,4.8rem);line-height:1}
+.vhead .lead{margin:.7rem 0 1.1rem;max-width:34ch}
+[lang=bn] :is(h1,h2,.btn){letter-spacing:0;line-height:1.25}
+.lang{display:inline-flex;background:#ffffff1f;border-radius:99px;padding:.25rem}
+.lang button{border:0;background:none;color:#fff;font:600 1rem/1.2 "Hind Siliguri",sans-serif;border-radius:99px;padding:.6rem 1.2rem;min-height:44px}
+.lang [aria-pressed=true]{background:#fff;color:var(--deep)}
+#bridge{width:100%;max-width:38rem;overflow:visible}
+#bridge path{fill:none;stroke-linecap:round}
+.pier{stroke:#2c6b4c;stroke-width:5}.water{stroke:#5f7d8f;stroke-width:6}.deck{stroke:#2c6b4c;stroke-width:16}
+.done{stroke:var(--leaf);stroke-width:16;stroke-dasharray:var(--p,.125) 2;transition:stroke-dasharray .9s var(--ease)}
+#walker{fill:var(--mango);stroke:var(--deep);stroke-width:5}
+#leaves g>g{transform:scale(0);transition:transform .8s cubic-bezier(.3,1.6,.5,1)}#leaves .on>g{transform:none}
+#leaves path:first-child{fill:var(--leaf)}#leaves path+path{stroke:#fff;stroke-width:3}
+.vbody{margin-top:-3.5rem;padding-bottom:var(--gap)}
+#vform,#thanks{background:#fff;border-radius:var(--r);box-shadow:0 14px 50px #0f3d2a2e;padding:clamp(1.3rem,4vw,3.2rem);max-width:58rem;margin-inline:auto;position:relative}
+#vform[hidden]{display:none}
+#review dd span{display:block}
+.step:not([hidden]){display:grid;gap:1.6rem;animation:stepin .45s var(--ease)}@keyframes stepin{from{opacity:0;translate:2rem 0}}
+.sh h2{font-size:clamp(1.8rem,1.4rem + 1.6vw,2.7rem);outline-offset:6px}.sh p{color:var(--deck);margin-top:.4rem}
+#vform h2:focus,#thanks h2:focus{outline:0;box-shadow:none}
+.f{display:grid;gap:.45rem;min-width:0}.f label:not(.tick),.f legend{display:block}
+.f small{font-weight:400;font-size:.95rem;color:var(--deck);margin-inline-start:.5rem}
+.two{display:grid;gap:1.6rem;align-items:start}@media (min-width:44rem){.two{grid-template-columns:1fr 1fr}}
+.err{color:#b3261e;font-weight:600;font-size:1rem}.err[hidden]{display:none}[aria-invalid=true]{border-color:#b3261e}
+.guard:not([hidden]){display:grid;gap:1.1rem;background:#fff4d3;border-radius:1.25rem;padding:1.2rem}
+.chips span{min-height:46px}
+.teams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin-top:.6rem}@media (min-width:52rem){.teams{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.f .teams label{position:relative;display:grid}.teams input{position:absolute;inset:0;opacity:0;height:100%;min-height:0;cursor:pointer}
+.tm{display:flex;flex-direction:column;gap:.3rem;border-radius:1.25rem;background:var(--mist);padding:1rem;border:3px solid transparent;transition:background .25s,color .25s}
+.tm svg{width:2rem;height:2rem;fill:none;stroke:var(--leaf-text);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:.4rem}
+.tm b{font-weight:600;line-height:1.25}.tm i{font-style:normal;font-weight:400;font-size:.92rem;line-height:1.3;color:var(--deck);margin-top:auto}
+.teams input:checked+.tm{background:var(--deep);color:#fff}.teams input:checked+.tm svg{stroke:var(--mango)}.teams input:checked+.tm i{color:#dbe8e0}
+.teams input:focus-visible+.tm{outline:3px solid var(--mango);outline-offset:3px}
+.tick{display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:start;font-weight:400;cursor:pointer}.tick input{width:1.7rem;height:1.7rem;min-height:0;padding:0;margin:0;accent-color:var(--deep)}
+.hp{position:absolute;left:-999px;width:1px;height:1px;overflow:hidden}
+.acts{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:.6rem}#next{flex:1 1 12rem}.acts [hidden],#how[hidden]{display:none}.btn[disabled]{opacity:.6;cursor:wait}
+#thanks:not([hidden]){display:grid;gap:2rem;align-items:center}@media (min-width:52rem){#thanks:not([hidden]){grid-template-columns:1.1fr 1fr}}
+#thanks h2{font-size:clamp(2rem,1.5rem + 2vw,3.2rem);overflow-wrap:anywhere}#card{border-radius:1.4rem;width:100%;height:auto}
+.again{background:none;border:0;padding:.7rem 0;min-height:44px;color:var(--leaf-text);font-weight:600;font-size:1rem;text-decoration:underline;text-underline-offset:.2em}
+@media (min-width:60rem){.vhead{padding:8.5rem 0 7rem}.vhead .wrap{grid-template-columns:1fr 1.1fr}}
+@media (max-width:59.99rem){#bridge{max-width:26rem;margin-inline:auto}}
